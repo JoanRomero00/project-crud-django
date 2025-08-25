@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block  content %}
+    <h1>Hello Word</h1>
+    <h2>Signup</h2>
+
+    {{error}}
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button>Signup</button>
+    </form>
+{% endblock  %}
